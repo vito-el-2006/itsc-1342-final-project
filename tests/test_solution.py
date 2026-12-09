@@ -1,4 +1,4 @@
-# [Your Full Name] - Final Project Unit Tests
+# Vittorio Enzo Lester - Final Project Unit Tests
 import sys
 import os
 import hashlib
